@@ -65,12 +65,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceAbout.git",
-                "reference": "dced7eb32a99099fb2928feac81fdb848511b5bd"
+                "reference": "f58096fcbb7fa8c0618adce2c876b74e59061ada"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceAbout/zipball/dced7eb32a99099fb2928feac81fdb848511b5bd",
-                "reference": "dced7eb32a99099fb2928feac81fdb848511b5bd",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceAbout/zipball/f58096fcbb7fa8c0618adce2c876b74e59061ada",
+                "reference": "f58096fcbb7fa8c0618adce2c876b74e59061ada",
                 "shasum": ""
             },
             "require": {
@@ -83,7 +83,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-08T12:46:34+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceAbout"
@@ -129,12 +129,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceArticleInfo",
-                "reference": "6e4cb935be6e398b879820c66946991547af9710"
+                "reference": "1dfa03ee2f0cfda3af68974c69c44d5645250b52"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceArticleInfo/zipball/6e4cb935be6e398b879820c66946991547af9710",
-                "reference": "6e4cb935be6e398b879820c66946991547af9710",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceArticleInfo/zipball/1dfa03ee2f0cfda3af68974c69c44d5645250b52",
+                "reference": "1dfa03ee2f0cfda3af68974c69c44d5645250b52",
                 "shasum": ""
             },
             "require": {
@@ -147,7 +147,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:40+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceArticleInfo"
@@ -190,12 +190,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceAuthors.git",
-                "reference": "5b1cd973a4a5a02a06a95c5b9f1f86eff67fd1ba"
+                "reference": "2c0babdf34f9ec884ab063f2a803f84b6948843e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceAuthors/zipball/5b1cd973a4a5a02a06a95c5b9f1f86eff67fd1ba",
-                "reference": "5b1cd973a4a5a02a06a95c5b9f1f86eff67fd1ba",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceAuthors/zipball/2c0babdf34f9ec884ab063f2a803f84b6948843e",
+                "reference": "2c0babdf34f9ec884ab063f2a803f84b6948843e",
                 "shasum": ""
             },
             "require": {
@@ -208,7 +208,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:40+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceAuthors"
@@ -256,12 +256,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceAvatars.git",
-                "reference": "8161e81620655270e651c2b44b00da548bf7a3c0"
+                "reference": "c0c6805c0e224aa11ac698a086fc4dd0fbc50866"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceAvatars/zipball/8161e81620655270e651c2b44b00da548bf7a3c0",
-                "reference": "8161e81620655270e651c2b44b00da548bf7a3c0",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceAvatars/zipball/c0c6805c0e224aa11ac698a086fc4dd0fbc50866",
+                "reference": "c0c6805c0e224aa11ac698a086fc4dd0fbc50866",
                 "shasum": ""
             },
             "require": {
@@ -274,7 +274,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-09-21T09:14:05+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceAvatars"
@@ -317,12 +317,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceChecklist.git",
-                "reference": "1a649b3a06491d602e6151521e06383865e699e4"
+                "reference": "a96068ba25db041ad17092b2c382658b3783abc7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceChecklist/zipball/1a649b3a06491d602e6151521e06383865e699e4",
-                "reference": "1a649b3a06491d602e6151521e06383865e699e4",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceChecklist/zipball/a96068ba25db041ad17092b2c382658b3783abc7",
+                "reference": "a96068ba25db041ad17092b2c382658b3783abc7",
                 "shasum": ""
             },
             "require": {
@@ -335,7 +335,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:40+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceChecklist"
@@ -378,12 +378,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceConfigManager",
-                "reference": "b5c96d9d50db970bd35fc7aa02baee23efbae11a"
+                "reference": "1146429a0e6530205e4e61b62a2de3f93d13a913"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceConfigManager/zipball/b5c96d9d50db970bd35fc7aa02baee23efbae11a",
-                "reference": "b5c96d9d50db970bd35fc7aa02baee23efbae11a",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceConfigManager/zipball/1146429a0e6530205e4e61b62a2de3f93d13a913",
+                "reference": "1146429a0e6530205e4e61b62a2de3f93d13a913",
                 "shasum": ""
             },
             "require": {
@@ -396,7 +396,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-10-12T10:12:17+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceConfigManager"
@@ -439,12 +439,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceContextMenu.git",
-                "reference": "91113b32b30bfed31fa49d6a683924d6791307aa"
+                "reference": "9f543feefe7b25a81b36cc2a5c2039673787372b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceContextMenu/zipball/91113b32b30bfed31fa49d6a683924d6791307aa",
-                "reference": "91113b32b30bfed31fa49d6a683924d6791307aa",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceContextMenu/zipball/9f543feefe7b25a81b36cc2a5c2039673787372b",
+                "reference": "9f543feefe7b25a81b36cc2a5c2039673787372b",
                 "shasum": ""
             },
             "require": {
@@ -457,7 +457,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:40+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceContextMenu"
@@ -505,12 +505,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceCountThings.git",
-                "reference": "7217d62c66b261ad413a7e7e6223900820a88200"
+                "reference": "1ee6aa3e49d6c6838df25d7297441ecb205e7ab3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceCountThings/zipball/7217d62c66b261ad413a7e7e6223900820a88200",
-                "reference": "7217d62c66b261ad413a7e7e6223900820a88200",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceCountThings/zipball/1ee6aa3e49d6c6838df25d7297441ecb205e7ab3",
+                "reference": "1ee6aa3e49d6c6838df25d7297441ecb205e7ab3",
                 "shasum": ""
             },
             "require": {
@@ -523,7 +523,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:40+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceCountThings"
@@ -566,12 +566,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceCustomMenu.git",
-                "reference": "95dca7d431a667d5019d31eda64da7427121a290"
+                "reference": "c00fe59d889cb2f7d7429d03f5be9edc0ab169f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceCustomMenu/zipball/95dca7d431a667d5019d31eda64da7427121a290",
-                "reference": "95dca7d431a667d5019d31eda64da7427121a290",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceCustomMenu/zipball/c00fe59d889cb2f7d7429d03f5be9edc0ab169f6",
+                "reference": "c00fe59d889cb2f7d7429d03f5be9edc0ab169f6",
                 "shasum": ""
             },
             "require": {
@@ -585,7 +585,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-09-11T12:02:19+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceCustomMenu"
@@ -628,12 +628,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-skins-BlueSpiceDiscovery.git",
-                "reference": "589898e6c7bf7f09eebeab1963c030977642fc75"
+                "reference": "2f6c5fcad11c230cac61527fbee5d60e4eee3717"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-skins-BlueSpiceDiscovery/zipball/589898e6c7bf7f09eebeab1963c030977642fc75",
-                "reference": "589898e6c7bf7f09eebeab1963c030977642fc75",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-skins-BlueSpiceDiscovery/zipball/2f6c5fcad11c230cac61527fbee5d60e4eee3717",
+                "reference": "2f6c5fcad11c230cac61527fbee5d60e4eee3717",
                 "shasum": ""
             },
             "require": {
@@ -650,7 +650,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-10-01T12:45:54+00:00",
             "type": "mediawiki-skin",
             "extra": {
                 "installer-name": "BlueSpiceDiscovery"
@@ -705,12 +705,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceDistributionConnector.git",
-                "reference": "0dd37da5fcfd766e2c275faad873a2dfbbbde666"
+                "reference": "4b0fe9b6cb15f7a320cac8b23b0b246262d3049e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceDistributionConnector/zipball/0dd37da5fcfd766e2c275faad873a2dfbbbde666",
-                "reference": "0dd37da5fcfd766e2c275faad873a2dfbbbde666",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceDistributionConnector/zipball/4b0fe9b6cb15f7a320cac8b23b0b246262d3049e",
+                "reference": "4b0fe9b6cb15f7a320cac8b23b0b246262d3049e",
                 "shasum": ""
             },
             "require": {
@@ -724,7 +724,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-09-17T15:19:16+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceDistributionConnector"
@@ -778,12 +778,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceEmoticons.git",
-                "reference": "e5a661fd2a7c56c2082e12cfdedc3c75b7a31f75"
+                "reference": "bfe2244d905932656c21e127c139d729482578ee"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceEmoticons/zipball/e5a661fd2a7c56c2082e12cfdedc3c75b7a31f75",
-                "reference": "e5a661fd2a7c56c2082e12cfdedc3c75b7a31f75",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceEmoticons/zipball/bfe2244d905932656c21e127c139d729482578ee",
+                "reference": "bfe2244d905932656c21e127c139d729482578ee",
                 "shasum": ""
             },
             "require": {
@@ -796,7 +796,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:40+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceEmoticons"
@@ -839,12 +839,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceExtendedSearch.git",
-                "reference": "685336a288702b0a66c39957f57077ed84a8159b"
+                "reference": "80aaf937cc5b56618810eb24799924eb9118f25e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceExtendedSearch/zipball/685336a288702b0a66c39957f57077ed84a8159b",
-                "reference": "685336a288702b0a66c39957f57077ed84a8159b",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceExtendedSearch/zipball/80aaf937cc5b56618810eb24799924eb9118f25e",
+                "reference": "80aaf937cc5b56618810eb24799924eb9118f25e",
                 "shasum": ""
             },
             "require": {
@@ -861,7 +861,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-29T14:42:19+00:00",
+            "time": "2026-09-23T09:30:15+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceExtendedSearch"
@@ -909,12 +909,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceExtendedStatistics.git",
-                "reference": "6246ea70e9da99cff1950b8ee4747009191dd7a8"
+                "reference": "383d241e54189e3a5cca60246f8cfe857661ab27"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceExtendedStatistics/zipball/6246ea70e9da99cff1950b8ee4747009191dd7a8",
-                "reference": "6246ea70e9da99cff1950b8ee4747009191dd7a8",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceExtendedStatistics/zipball/383d241e54189e3a5cca60246f8cfe857661ab27",
+                "reference": "383d241e54189e3a5cca60246f8cfe857661ab27",
                 "shasum": ""
             },
             "require": {
@@ -927,7 +927,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-25T13:09:36+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceExtendedStatistics"
@@ -975,12 +975,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceFoundation",
-                "reference": "7002c33047b326bd9fc46655fb462ec7af83f194"
+                "reference": "61649717495614d0e29f81ff493a2b058e83a53a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceFoundation/zipball/7002c33047b326bd9fc46655fb462ec7af83f194",
-                "reference": "7002c33047b326bd9fc46655fb462ec7af83f194",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceFoundation/zipball/61649717495614d0e29f81ff493a2b058e83a53a",
+                "reference": "61649717495614d0e29f81ff493a2b058e83a53a",
                 "shasum": ""
             },
             "require": {
@@ -1003,7 +1003,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-10-08T15:43:12+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceFoundation"
@@ -1055,12 +1055,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceHideTitle.git",
-                "reference": "672e7b85d8766ae5a16817e179ba67fdb2000598"
+                "reference": "b03745915964bf32ee0569e603041d02d5b74122"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceHideTitle/zipball/672e7b85d8766ae5a16817e179ba67fdb2000598",
-                "reference": "672e7b85d8766ae5a16817e179ba67fdb2000598",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceHideTitle/zipball/b03745915964bf32ee0569e603041d02d5b74122",
+                "reference": "b03745915964bf32ee0569e603041d02d5b74122",
                 "shasum": ""
             },
             "require": {
@@ -1073,7 +1073,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:40+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceHideTitle"
@@ -1119,12 +1119,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceInsertCategory.git",
-                "reference": "4decfaad970508261a6fe7a7c03e21824153d1d2"
+                "reference": "35dde006ec9c17d2e26637069dafe7fa64b0970d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceInsertCategory/zipball/4decfaad970508261a6fe7a7c03e21824153d1d2",
-                "reference": "4decfaad970508261a6fe7a7c03e21824153d1d2",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceInsertCategory/zipball/35dde006ec9c17d2e26637069dafe7fa64b0970d",
+                "reference": "35dde006ec9c17d2e26637069dafe7fa64b0970d",
                 "shasum": ""
             },
             "require": {
@@ -1137,7 +1137,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:40+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceInsertCategory"
@@ -1183,12 +1183,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceInstanceStatus",
-                "reference": "c92b119230084e8177500890b623ce4a30a5c7df"
+                "reference": "1533cc9a45174b82246c01108b65702d3c4caa27"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceInstanceStatus/zipball/c92b119230084e8177500890b623ce4a30a5c7df",
-                "reference": "c92b119230084e8177500890b623ce4a30a5c7df",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceInstanceStatus/zipball/1533cc9a45174b82246c01108b65702d3c4caa27",
+                "reference": "1533cc9a45174b82246c01108b65702d3c4caa27",
                 "shasum": ""
             },
             "require": {
@@ -1201,7 +1201,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-06T06:00:28+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceInstanceStatus"
@@ -1243,12 +1243,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceInterWikiLinks.git",
-                "reference": "7fb2c26df3393c61d412d0a59a1c1867b3b40c94"
+                "reference": "72a5c1257273aa46e92cee34a5c0446d4ffc3427"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceInterWikiLinks/zipball/7fb2c26df3393c61d412d0a59a1c1867b3b40c94",
-                "reference": "7fb2c26df3393c61d412d0a59a1c1867b3b40c94",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceInterWikiLinks/zipball/72a5c1257273aa46e92cee34a5c0446d4ffc3427",
+                "reference": "72a5c1257273aa46e92cee34a5c0446d4ffc3427",
                 "shasum": ""
             },
             "require": {
@@ -1261,7 +1261,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceInterWikiLinks"
@@ -1307,12 +1307,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceNamespaceManager.git",
-                "reference": "2b04dbc5b1c04941bde38bf5c3b57eb0a54635cb"
+                "reference": "2e01dde57916ae9fe3eda15765ec204a26da3758"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceNamespaceManager/zipball/2b04dbc5b1c04941bde38bf5c3b57eb0a54635cb",
-                "reference": "2b04dbc5b1c04941bde38bf5c3b57eb0a54635cb",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceNamespaceManager/zipball/2e01dde57916ae9fe3eda15765ec204a26da3758",
+                "reference": "2e01dde57916ae9fe3eda15765ec204a26da3758",
                 "shasum": ""
             },
             "require": {
@@ -1326,7 +1326,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceNamespaceManager"
@@ -1369,12 +1369,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpicePageAccess.git",
-                "reference": "0c5ef8155d08cd620f24d44e96199a4488f00b1b"
+                "reference": "d3a9d7ce91b1ab3da376ca1863cdbfefaafa59c5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpicePageAccess/zipball/0c5ef8155d08cd620f24d44e96199a4488f00b1b",
-                "reference": "0c5ef8155d08cd620f24d44e96199a4488f00b1b",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpicePageAccess/zipball/d3a9d7ce91b1ab3da376ca1863cdbfefaafa59c5",
+                "reference": "d3a9d7ce91b1ab3da376ca1863cdbfefaafa59c5",
                 "shasum": ""
             },
             "require": {
@@ -1387,7 +1387,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-10-08T15:23:17+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpicePageAccess"
@@ -1435,12 +1435,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpicePageAssignments.git",
-                "reference": "9f5c1d8d35db473aa7776f2ffed7b1dddc658d85"
+                "reference": "9f869c37746793152393cf1c0465bf6f348f826f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpicePageAssignments/zipball/9f5c1d8d35db473aa7776f2ffed7b1dddc658d85",
-                "reference": "9f5c1d8d35db473aa7776f2ffed7b1dddc658d85",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpicePageAssignments/zipball/9f869c37746793152393cf1c0465bf6f348f826f",
+                "reference": "9f869c37746793152393cf1c0465bf6f348f826f",
                 "shasum": ""
             },
             "require": {
@@ -1455,7 +1455,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpicePageAssignments"
@@ -1498,12 +1498,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpicePagesVisited.git",
-                "reference": "4379d4442f1d268bc0fd63f654f0c7dbf927ade2"
+                "reference": "8624bce21d88bdf94e797ae900bdc4840d33b4f4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpicePagesVisited/zipball/4379d4442f1d268bc0fd63f654f0c7dbf927ade2",
-                "reference": "4379d4442f1d268bc0fd63f654f0c7dbf927ade2",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpicePagesVisited/zipball/8624bce21d88bdf94e797ae900bdc4840d33b4f4",
+                "reference": "8624bce21d88bdf94e797ae900bdc4840d33b4f4",
                 "shasum": ""
             },
             "require": {
@@ -1516,7 +1516,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpicePagesVisited"
@@ -1564,12 +1564,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpicePageTemplates.git",
-                "reference": "550af1fa7481803e53a0c650540871081e128550"
+                "reference": "be2333b9bb79792a475a8e05e9f1f2947c91052e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpicePageTemplates/zipball/550af1fa7481803e53a0c650540871081e128550",
-                "reference": "550af1fa7481803e53a0c650540871081e128550",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpicePageTemplates/zipball/be2333b9bb79792a475a8e05e9f1f2947c91052e",
+                "reference": "be2333b9bb79792a475a8e05e9f1f2947c91052e",
                 "shasum": ""
             },
             "require": {
@@ -1583,7 +1583,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-09-16T11:00:12+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpicePageTemplates"
@@ -1631,12 +1631,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpicePermissionManager.git",
-                "reference": "bd78ffd546c52d015b48fba6941c6bb9a0d634fc"
+                "reference": "2b5dc5bb2cfb7952112d88cf879430527d0f0afa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpicePermissionManager/zipball/bd78ffd546c52d015b48fba6941c6bb9a0d634fc",
-                "reference": "bd78ffd546c52d015b48fba6941c6bb9a0d634fc",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpicePermissionManager/zipball/2b5dc5bb2cfb7952112d88cf879430527d0f0afa",
+                "reference": "2b5dc5bb2cfb7952112d88cf879430527d0f0afa",
                 "shasum": ""
             },
             "require": {
@@ -1651,7 +1651,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-09-10T09:22:03+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpicePermissionManager"
@@ -1699,12 +1699,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceQrCode",
-                "reference": "dbce50b7e8fd857fb7015b86c432dd8fd0f0d125"
+                "reference": "1ff7572a35e1cfa0890d5369d4bef96869e61296"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceQrCode/zipball/dbce50b7e8fd857fb7015b86c432dd8fd0f0d125",
-                "reference": "dbce50b7e8fd857fb7015b86c432dd8fd0f0d125",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceQrCode/zipball/1ff7572a35e1cfa0890d5369d4bef96869e61296",
+                "reference": "1ff7572a35e1cfa0890d5369d4bef96869e61296",
                 "shasum": ""
             },
             "require": {
@@ -1719,7 +1719,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceQrCode"
@@ -1762,12 +1762,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceReaders.git",
-                "reference": "d8068d4809175be96ea88488ab396d891a4a339c"
+                "reference": "d424f52c485ec1a53ab7fb872f65d729df6b481b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceReaders/zipball/d8068d4809175be96ea88488ab396d891a4a339c",
-                "reference": "d8068d4809175be96ea88488ab396d891a4a339c",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceReaders/zipball/d424f52c485ec1a53ab7fb872f65d729df6b481b",
+                "reference": "d424f52c485ec1a53ab7fb872f65d729df6b481b",
                 "shasum": ""
             },
             "require": {
@@ -1780,7 +1780,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-09-17T15:20:39+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceReaders"
@@ -1828,12 +1828,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceRSSFeeder",
-                "reference": "37ea6e4da79800a0999dcafa26752ac1054f8244"
+                "reference": "9bd9683bf7d5281f6dab4cc3b7b2c55df574f5b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceRSSFeeder/zipball/37ea6e4da79800a0999dcafa26752ac1054f8244",
-                "reference": "37ea6e4da79800a0999dcafa26752ac1054f8244",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceRSSFeeder/zipball/9bd9683bf7d5281f6dab4cc3b7b2c55df574f5b1",
+                "reference": "9bd9683bf7d5281f6dab4cc3b7b2c55df574f5b1",
                 "shasum": ""
             },
             "require": {
@@ -1846,7 +1846,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceRSSFeeder"
@@ -1894,12 +1894,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceSaferEdit.git",
-                "reference": "8e2d838e4ac4fd414e44f12fc63b13d01a8af70a"
+                "reference": "a293a851120e0f051a94b0e439cfbff134f829ab"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceSaferEdit/zipball/8e2d838e4ac4fd414e44f12fc63b13d01a8af70a",
-                "reference": "8e2d838e4ac4fd414e44f12fc63b13d01a8af70a",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceSaferEdit/zipball/a293a851120e0f051a94b0e439cfbff134f829ab",
+                "reference": "a293a851120e0f051a94b0e439cfbff134f829ab",
                 "shasum": ""
             },
             "require": {
@@ -1912,7 +1912,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-06T06:59:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceSaferEdit"
@@ -1955,12 +1955,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceSmartList.git",
-                "reference": "038156c50af0aad8e79a98095c6e50d09df2a649"
+                "reference": "9cb15e7b8f51e1ba7836337de1a23e93de43da51"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceSmartList/zipball/038156c50af0aad8e79a98095c6e50d09df2a649",
-                "reference": "038156c50af0aad8e79a98095c6e50d09df2a649",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceSmartList/zipball/9cb15e7b8f51e1ba7836337de1a23e93de43da51",
+                "reference": "9cb15e7b8f51e1ba7836337de1a23e93de43da51",
                 "shasum": ""
             },
             "require": {
@@ -1974,7 +1974,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceSmartList"
@@ -2020,12 +2020,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceTagCloud",
-                "reference": "747835bad15e05c90f495b4f81cf88e5de4eef47"
+                "reference": "e9901e564006d9d674c2e2ab923550097a9daa94"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceTagCloud/zipball/747835bad15e05c90f495b4f81cf88e5de4eef47",
-                "reference": "747835bad15e05c90f495b4f81cf88e5de4eef47",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceTagCloud/zipball/e9901e564006d9d674c2e2ab923550097a9daa94",
+                "reference": "e9901e564006d9d674c2e2ab923550097a9daa94",
                 "shasum": ""
             },
             "require": {
@@ -2038,7 +2038,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-06T06:12:01+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceTagCloud"
@@ -2081,12 +2081,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceUsageTracker",
-                "reference": "40057cb5004cb7cf0b1305378c28da768818923d"
+                "reference": "cc9cb67cafff46cfb451169e622f61bf57913752"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceUsageTracker/zipball/40057cb5004cb7cf0b1305378c28da768818923d",
-                "reference": "40057cb5004cb7cf0b1305378c28da768818923d",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceUsageTracker/zipball/cc9cb67cafff46cfb451169e622f61bf57913752",
+                "reference": "cc9cb67cafff46cfb451169e622f61bf57913752",
                 "shasum": ""
             },
             "require": {
@@ -2099,7 +2099,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceUsageTracker"
@@ -2142,12 +2142,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceUserManager.git",
-                "reference": "625ecabc2e07c3aab14ee1f9c176b12d6e326db7"
+                "reference": "da4535108da846f784b1268d43f05af5ef840aa6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceUserManager/zipball/625ecabc2e07c3aab14ee1f9c176b12d6e326db7",
-                "reference": "625ecabc2e07c3aab14ee1f9c176b12d6e326db7",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceUserManager/zipball/da4535108da846f784b1268d43f05af5ef840aa6",
+                "reference": "da4535108da846f784b1268d43f05af5ef840aa6",
                 "shasum": ""
             },
             "require": {
@@ -2160,7 +2160,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-10-02T06:01:00+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceUserManager"
@@ -2208,17 +2208,18 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceUserSidebar.git",
-                "reference": "db040a5d081105fb5909aa1395e9a5ab39a21fca"
+                "reference": "373d21a3e6f43d240ab495e10687fe09119abf8e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceUserSidebar/zipball/db040a5d081105fb5909aa1395e9a5ab39a21fca",
-                "reference": "db040a5d081105fb5909aa1395e9a5ab39a21fca",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceUserSidebar/zipball/373d21a3e6f43d240ab495e10687fe09119abf8e",
+                "reference": "373d21a3e6f43d240ab495e10687fe09119abf8e",
                 "shasum": ""
             },
             "require": {
                 "composer/installers": "~1.0|~2",
-                "mwstake/mediawiki-component-manifestregistry": "~3"
+                "mwstake/mediawiki-component-manifestregistry": "~3",
+                "mwstake/mediawiki-component-wikitext": "~7"
             },
             "require-dev": {
                 "mediawiki/mediawiki-codesniffer": "45.0.0",
@@ -2227,7 +2228,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-09-16T19:02:19+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceUserSidebar"
@@ -2270,12 +2271,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceVisualEditorConnector",
-                "reference": "c798001c5469d836b9b8c358db4a693a1c456a21"
+                "reference": "c3665e48c7852198fa927f66606ce4931fbf63ad"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceVisualEditorConnector/zipball/c798001c5469d836b9b8c358db4a693a1c456a21",
-                "reference": "c798001c5469d836b9b8c358db4a693a1c456a21",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceVisualEditorConnector/zipball/c3665e48c7852198fa927f66606ce4931fbf63ad",
+                "reference": "c3665e48c7852198fa927f66606ce4931fbf63ad",
                 "shasum": ""
             },
             "require": {
@@ -2288,7 +2289,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-27T09:55:14+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceVisualEditorConnector"
@@ -2331,12 +2332,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceWatchList",
-                "reference": "f81578f45c15ba61271acfd3ccba927133e8c9a4"
+                "reference": "ae15c45cb21be24dddf46e414dd72b7ffa07160f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceWatchList/zipball/f81578f45c15ba61271acfd3ccba927133e8c9a4",
-                "reference": "f81578f45c15ba61271acfd3ccba927133e8c9a4",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceWatchList/zipball/ae15c45cb21be24dddf46e414dd72b7ffa07160f",
+                "reference": "ae15c45cb21be24dddf46e414dd72b7ffa07160f",
                 "shasum": ""
             },
             "require": {
@@ -2349,7 +2350,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceWatchList"
@@ -2397,12 +2398,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-BlueSpiceWhoIsOnline",
-                "reference": "66bbec990b10be04fdb63741728e48bd9ea51068"
+                "reference": "21d90bb073d6a6a2b7ad26b9ce923a82572df429"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceWhoIsOnline/zipball/66bbec990b10be04fdb63741728e48bd9ea51068",
-                "reference": "66bbec990b10be04fdb63741728e48bd9ea51068",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-BlueSpiceWhoIsOnline/zipball/21d90bb073d6a6a2b7ad26b9ce923a82572df429",
+                "reference": "21d90bb073d6a6a2b7ad26b9ce923a82572df429",
                 "shasum": ""
             },
             "require-dev": {
@@ -2412,7 +2413,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-08-04T14:04:41+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "BlueSpiceWhoIsOnline"
@@ -3266,17 +3267,17 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.15.1",
-            "version_normalized": "7.15.1.0",
+            "version": "7.15.2",
+            "version_normalized": "7.15.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "61443dfb33c62f308ee8add20f45b4d6e4bf8d2f"
+                "reference": "744101956d78b7c1384d0cbf379db13e859167bf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/61443dfb33c62f308ee8add20f45b4d6e4bf8d2f",
-                "reference": "61443dfb33c62f308ee8add20f45b4d6e4bf8d2f",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/744101956d78b7c1384d0cbf379db13e859167bf",
+                "reference": "744101956d78b7c1384d0cbf379db13e859167bf",
                 "shasum": ""
             },
             "require": {
@@ -3305,7 +3306,7 @@
                 "ext-intl": "Required for Internationalized Domain Name (IDN) support",
                 "psr/log": "Required for using the Log middleware"
             },
-            "time": "2026-07-18T11:23:11+00:00",
+            "time": "2026-07-26T23:23:20+00:00",
             "type": "library",
             "extra": {
                 "bamarni-bin": {
@@ -3377,7 +3378,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.15.1"
+                "source": "https://github.com/guzzle/guzzle/tree/7.15.2"
             },
             "funding": [
                 {
@@ -3397,17 +3398,17 @@
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "2.5.1",
-            "version_normalized": "2.5.1.0",
+            "version": "2.6.0",
+            "version_normalized": "2.6.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/promises.git",
-                "reference": "9ad1e4fc607446a055b95870c7f668e93b5cff29"
+                "reference": "3d88c829bd5f13d13847b39067dbf09a60af2154"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/promises/zipball/9ad1e4fc607446a055b95870c7f668e93b5cff29",
-                "reference": "9ad1e4fc607446a055b95870c7f668e93b5cff29",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/3d88c829bd5f13d13847b39067dbf09a60af2154",
+                "reference": "3d88c829bd5f13d13847b39067dbf09a60af2154",
                 "shasum": ""
             },
             "require": {
@@ -3418,7 +3419,7 @@
                 "bamarni/composer-bin-plugin": "^1.8.2",
                 "phpunit/phpunit": "^8.5.52 || ^9.6.34"
             },
-            "time": "2026-07-08T15:48:39+00:00",
+            "time": "2026-10-18T12:46:59+00:00",
             "type": "library",
             "extra": {
                 "bamarni-bin": {
@@ -3464,7 +3465,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/2.5.1"
+                "source": "https://github.com/guzzle/promises/tree/2.6.0"
             },
             "funding": [
                 {
@@ -3484,17 +3485,17 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.13.0",
-            "version_normalized": "2.13.0.0",
+            "version": "2.13.2",
+            "version_normalized": "2.13.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "dad89620b7a6edb60c15858442eb2e408b45d8f4"
+                "reference": "adee536f95101929f262b8c59e8a61472f347d58"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/dad89620b7a6edb60c15858442eb2e408b45d8f4",
-                "reference": "dad89620b7a6edb60c15858442eb2e408b45d8f4",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/adee536f95101929f262b8c59e8a61472f347d58",
+                "reference": "adee536f95101929f262b8c59e8a61472f347d58",
                 "shasum": ""
             },
             "require": {
@@ -3518,7 +3519,7 @@
             "suggest": {
                 "laminas/laminas-httphandlerrunner": "Emit PSR-7 responses"
             },
-            "time": "2026-07-16T22:23:49+00:00",
+            "time": "2026-10-17T23:49:46+00:00",
             "type": "library",
             "extra": {
                 "bamarni-bin": {
@@ -3586,7 +3587,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.13.0"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.2"
             },
             "funding": [
                 {
@@ -3611,12 +3612,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-FilterSpecialPages.git",
-                "reference": "e10939554e234eab07b195b8721239a656f6d7da"
+                "reference": "0f294b14dd708c8980d0aeb038f7982aaeb8f36d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-FilterSpecialPages/zipball/e10939554e234eab07b195b8721239a656f6d7da",
-                "reference": "e10939554e234eab07b195b8721239a656f6d7da",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-FilterSpecialPages/zipball/0f294b14dd708c8980d0aeb038f7982aaeb8f36d",
+                "reference": "0f294b14dd708c8980d0aeb038f7982aaeb8f36d",
                 "shasum": ""
             },
             "require": {
@@ -3629,7 +3630,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-08-04T14:04:42+00:00",
             "type": "mediawiki-extension",
             "installation-source": "dist",
             "scripts": {
@@ -3910,12 +3911,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-ContentDroplets.git",
-                "reference": "67291726001d6bd22c8fec6605b5689a3438565d"
+                "reference": "0eb854be64ea31a284b8a5c1b9ad41ccc99cbb4b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-ContentDroplets/zipball/67291726001d6bd22c8fec6605b5689a3438565d",
-                "reference": "67291726001d6bd22c8fec6605b5689a3438565d",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-ContentDroplets/zipball/0eb854be64ea31a284b8a5c1b9ad41ccc99cbb4b",
+                "reference": "0eb854be64ea31a284b8a5c1b9ad41ccc99cbb4b",
                 "shasum": ""
             },
             "require": {
@@ -3930,7 +3931,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:13+00:00",
+            "time": "2026-09-15T13:33:11+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "ContentDroplets"
@@ -3972,12 +3973,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-EnhancedStandardUIs.git",
-                "reference": "f9f44ff9a50625ff45cdf8e536e213c5678327a7"
+                "reference": "74b9c18604b9b47b73d57266b85416f37ac6bdb9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-EnhancedStandardUIs/zipball/f9f44ff9a50625ff45cdf8e536e213c5678327a7",
-                "reference": "f9f44ff9a50625ff45cdf8e536e213c5678327a7",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-EnhancedStandardUIs/zipball/74b9c18604b9b47b73d57266b85416f37ac6bdb9",
+                "reference": "74b9c18604b9b47b73d57266b85416f37ac6bdb9",
                 "shasum": ""
             },
             "require": {
@@ -3990,7 +3991,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-09-17T11:34:02+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "EnhancedStandardUIs"
@@ -4032,12 +4033,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-EnhancedUpload",
-                "reference": "628bda5a74421daf12feb1712b322ec13e386424"
+                "reference": "2abf104223ed20b7d7136a024597a20096624f7e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-EnhancedUpload/zipball/628bda5a74421daf12feb1712b322ec13e386424",
-                "reference": "628bda5a74421daf12feb1712b322ec13e386424",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-EnhancedUpload/zipball/2abf104223ed20b7d7136a024597a20096624f7e",
+                "reference": "2abf104223ed20b7d7136a024597a20096624f7e",
                 "shasum": ""
             },
             "require": {
@@ -4051,7 +4052,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-09-21T10:46:10+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "EnhancedUpload"
@@ -4103,12 +4104,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-FlexiSkin.git",
-                "reference": "b2688e034b954c4de8f0cc70b8940c9fa673ef7f"
+                "reference": "5ec4b153d90631741fa5650f533bdbf464ea24af"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-FlexiSkin/zipball/b2688e034b954c4de8f0cc70b8940c9fa673ef7f",
-                "reference": "b2688e034b954c4de8f0cc70b8940c9fa673ef7f",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-FlexiSkin/zipball/5ec4b153d90631741fa5650f533bdbf464ea24af",
+                "reference": "5ec4b153d90631741fa5650f533bdbf464ea24af",
                 "shasum": ""
             },
             "require": {
@@ -4122,7 +4123,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-13T17:46:27+00:00",
+            "time": "2026-09-17T19:11:10+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "FlexiSkin"
@@ -4247,12 +4248,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-ImageMapEdit",
-                "reference": "bb5cbd37314a22305ff623e5b04304d50a4de041"
+                "reference": "47f0f7f2ecf130d5dce06bfa0afde341554048cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-ImageMapEdit/zipball/bb5cbd37314a22305ff623e5b04304d50a4de041",
-                "reference": "bb5cbd37314a22305ff623e5b04304d50a4de041",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-ImageMapEdit/zipball/47f0f7f2ecf130d5dce06bfa0afde341554048cc",
+                "reference": "47f0f7f2ecf130d5dce06bfa0afde341554048cc",
                 "shasum": ""
             },
             "require": {
@@ -4265,7 +4266,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-08-04T14:04:42+00:00",
             "type": "mediawiki-extension",
             "installation-source": "dist",
             "scripts": {
@@ -4305,12 +4306,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-InviteSignup.git",
-                "reference": "117f0f535547059f8f2576acdd32a6cb48122521"
+                "reference": "e0576a2099238ef700ac5f98d3408a98ecfe7853"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-InviteSignup/zipball/117f0f535547059f8f2576acdd32a6cb48122521",
-                "reference": "117f0f535547059f8f2576acdd32a6cb48122521",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-InviteSignup/zipball/e0576a2099238ef700ac5f98d3408a98ecfe7853",
+                "reference": "e0576a2099238ef700ac5f98d3408a98ecfe7853",
                 "shasum": ""
             },
             "require": {
@@ -4322,7 +4323,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-23T14:40:40+00:00",
+            "time": "2026-10-01T15:42:43+00:00",
             "type": "mediawiki-extension",
             "installation-source": "dist",
             "scripts": {
@@ -4461,16 +4462,17 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-MenuEditor",
-                "reference": "8bb687e07ca454882331c2159b75d02a42b43373"
+                "reference": "ec910f3e8610296f7086e721129176f064bad959"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-MenuEditor/zipball/8bb687e07ca454882331c2159b75d02a42b43373",
-                "reference": "8bb687e07ca454882331c2159b75d02a42b43373",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-MenuEditor/zipball/ec910f3e8610296f7086e721129176f064bad959",
+                "reference": "ec910f3e8610296f7086e721129176f064bad959",
                 "shasum": ""
             },
             "require": {
                 "composer/installers": "~1.0|~2",
+                "mwstake/mediawiki-component-manifestregistry": "~3",
                 "mwstake/mediawiki-component-wikitext": "~7"
             },
             "require-dev": {
@@ -4480,7 +4482,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-09-08T09:26:22+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "MenuEditor"
@@ -4523,12 +4525,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-NotifyMe.git",
-                "reference": "c8f5056381d365151b92aeef04d4b3b6b83306fa"
+                "reference": "d76944a9f18381b8340f499bc444b408a6d0ca8a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-NotifyMe/zipball/c8f5056381d365151b92aeef04d4b3b6b83306fa",
-                "reference": "c8f5056381d365151b92aeef04d4b3b6b83306fa",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-NotifyMe/zipball/d76944a9f18381b8340f499bc444b408a6d0ca8a",
+                "reference": "d76944a9f18381b8340f499bc444b408a6d0ca8a",
                 "shasum": ""
             },
             "require": {
@@ -4547,7 +4549,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T15:22:00+00:00",
+            "time": "2026-09-17T16:04:55+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "NotifyMe"
@@ -4590,12 +4592,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-OOJSPlus.git",
-                "reference": "024b3f6db12ed29b55fd35a614efc98521cb45f2"
+                "reference": "8884fedac99a531946b05f7b634de27c82e66623"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-OOJSPlus/zipball/024b3f6db12ed29b55fd35a614efc98521cb45f2",
-                "reference": "024b3f6db12ed29b55fd35a614efc98521cb45f2",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-OOJSPlus/zipball/8884fedac99a531946b05f7b634de27c82e66623",
+                "reference": "8884fedac99a531946b05f7b634de27c82e66623",
                 "shasum": ""
             },
             "require": {
@@ -4611,7 +4613,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2025-07-07T08:03:29+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "OOJSPlus"
@@ -4659,7 +4661,7 @@
             "source": {
                 "type": "git",
                 "url": "git@gitlab.hallowelt.com:BlueSpice/mediawiki-extensions-pageheader.git",
-                "reference": "33893c07623da90e7d715e8a6e4f8f8897858ef7"
+                "reference": "3d0da65e007ec57abd79dbd0f819eaa95dc203a0"
             },
             "require": {
                 "composer/installers": "~1.0|~2",
@@ -4673,7 +4675,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-06-26T09:42:20+00:00",
+            "time": "2026-08-05T07:45:37+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "PageHeader"
@@ -4725,12 +4727,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-PDFCreator.git",
-                "reference": "a79a67436b96369968d3c568319e016ba4bd0dfa"
+                "reference": "a55a90b5a8f9b32630dae14147010442d7d03581"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-PDFCreator/zipball/a79a67436b96369968d3c568319e016ba4bd0dfa",
-                "reference": "a79a67436b96369968d3c568319e016ba4bd0dfa",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-PDFCreator/zipball/a55a90b5a8f9b32630dae14147010442d7d03581",
+                "reference": "a55a90b5a8f9b32630dae14147010442d7d03581",
                 "shasum": ""
             },
             "require": {
@@ -4743,7 +4745,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-10-07T13:30:40+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "PDFCreator"
@@ -4824,12 +4826,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-StandardDialogs",
-                "reference": "d6b503b788f66a9bf4e901a5361988d4c57f5783"
+                "reference": "74d6a2ef495542c20880bbd08d57d61fefd4b56b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-StandardDialogs/zipball/d6b503b788f66a9bf4e901a5361988d4c57f5783",
-                "reference": "d6b503b788f66a9bf4e901a5361988d4c57f5783",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-StandardDialogs/zipball/74d6a2ef495542c20880bbd08d57d61fefd4b56b",
+                "reference": "74d6a2ef495542c20880bbd08d57d61fefd4b56b",
                 "shasum": ""
             },
             "require": {
@@ -4842,7 +4844,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-09-30T13:42:52+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "StandardDialogs"
@@ -4933,12 +4935,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-UserFunctions",
-                "reference": "5a672a6b55f475b2a6b90a92e4e47ab65cc808ac"
+                "reference": "a335d2edf876777e707222c8074faa04eb1dd019"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-UserFunctions/zipball/5a672a6b55f475b2a6b90a92e4e47ab65cc808ac",
-                "reference": "5a672a6b55f475b2a6b90a92e4e47ab65cc808ac",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-UserFunctions/zipball/a335d2edf876777e707222c8074faa04eb1dd019",
+                "reference": "a335d2edf876777e707222c8074faa04eb1dd019",
                 "shasum": ""
             },
             "require": {
@@ -4950,7 +4952,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-24T09:10:07+00:00",
+            "time": "2026-10-02T08:22:35+00:00",
             "type": "mediawiki-extension",
             "installation-source": "dist",
             "scripts": {
@@ -5001,12 +5003,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-UserProfile.git",
-                "reference": "0dae54a3d990bfb310b025f08cf01f3fc85e9328"
+                "reference": "818bc88ab2a082978aeac8aaa3bc08159b2a7995"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-UserProfile/zipball/0dae54a3d990bfb310b025f08cf01f3fc85e9328",
-                "reference": "0dae54a3d990bfb310b025f08cf01f3fc85e9328",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-UserProfile/zipball/818bc88ab2a082978aeac8aaa3bc08159b2a7995",
+                "reference": "818bc88ab2a082978aeac8aaa3bc08159b2a7995",
                 "shasum": ""
             },
             "require": {
@@ -5022,7 +5024,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-06-26T08:23:19+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "UserProfile"
@@ -5144,12 +5146,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-VisualEditorPlus.git",
-                "reference": "e238ff9e1c1b927cf57d284b1339819ab13db195"
+                "reference": "23695d267bc90e71bed1f2ac7aacf3d24f6c5947"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-VisualEditorPlus/zipball/e238ff9e1c1b927cf57d284b1339819ab13db195",
-                "reference": "e238ff9e1c1b927cf57d284b1339819ab13db195",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-VisualEditorPlus/zipball/23695d267bc90e71bed1f2ac7aacf3d24f6c5947",
+                "reference": "23695d267bc90e71bed1f2ac7aacf3d24f6c5947",
                 "shasum": ""
             },
             "require": {
@@ -5162,7 +5164,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-08-04T14:04:43+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "VisualEditorPlus"
@@ -5204,12 +5206,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wikimedia/mediawiki-extensions-VueJsPlus.git",
-                "reference": "29b9181c3d907e05323da4e1d36030400eaf184b"
+                "reference": "7cf3874f20428154c3a3f30ae33f160f1bc7b7b8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-VueJsPlus/zipball/29b9181c3d907e05323da4e1d36030400eaf184b",
-                "reference": "29b9181c3d907e05323da4e1d36030400eaf184b",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-VueJsPlus/zipball/7cf3874f20428154c3a3f30ae33f160f1bc7b7b8",
+                "reference": "7cf3874f20428154c3a3f30ae33f160f1bc7b7b8",
                 "shasum": ""
             },
             "require": {
@@ -5222,7 +5224,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-07-27T07:53:14+00:00",
+            "time": "2026-08-04T14:04:43+00:00",
             "type": "mediawiki-extension",
             "extra": {
                 "installer-name": "VueJsPlus"
@@ -5418,17 +5420,17 @@
         },
         {
             "name": "mwstake/mediawiki-component-commonuserinterface",
-            "version": "7.0.1",
-            "version_normalized": "7.0.1.0",
+            "version": "7.0.3",
+            "version_normalized": "7.0.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hallowelt/mwstake-mediawiki-component-commonuserinterface.git",
-                "reference": "103ea6d53e5a43a978225ced6367d5427380d860"
+                "reference": "7de8d17038f70782faf9029e11066c818c536d9d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-commonuserinterface/zipball/103ea6d53e5a43a978225ced6367d5427380d860",
-                "reference": "103ea6d53e5a43a978225ced6367d5427380d860",
+                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-commonuserinterface/zipball/7de8d17038f70782faf9029e11066c818c536d9d",
+                "reference": "7de8d17038f70782faf9029e11066c818c536d9d",
                 "shasum": ""
             },
             "require": {
@@ -5442,7 +5444,7 @@
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-05-13T12:55:24+00:00",
+            "time": "2026-07-31T12:05:09+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -5469,7 +5471,7 @@
             "description": "Provides common user interface elements and customizeable stylings",
             "support": {
                 "issues": "https://github.com/hallowelt/mwstake-mediawiki-component-commonuserinterface/issues",
-                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-commonuserinterface/tree/7.0.1"
+                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-commonuserinterface/tree/7.0.3"
             },
             "install-path": "../mwstake/mediawiki-component-commonuserinterface"
         },
@@ -5532,17 +5534,17 @@
         },
         {
             "name": "mwstake/mediawiki-component-contentprovisioner",
-            "version": "3.0.3",
-            "version_normalized": "3.0.3.0",
+            "version": "3.0.4",
+            "version_normalized": "3.0.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hallowelt/mwstake-mediawiki-component-contentprovisioner.git",
-                "reference": "5c0549bedf7adb05bc7becc677d6a645b94eb153"
+                "reference": "a0b1a8fa23166230d50a853ced9bb7623514af83"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-contentprovisioner/zipball/5c0549bedf7adb05bc7becc677d6a645b94eb153",
-                "reference": "5c0549bedf7adb05bc7becc677d6a645b94eb153",
+                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-contentprovisioner/zipball/a0b1a8fa23166230d50a853ced9bb7623514af83",
+                "reference": "a0b1a8fa23166230d50a853ced9bb7623514af83",
                 "shasum": ""
             },
             "require": {
@@ -5550,13 +5552,13 @@
                 "mwstake/mediawiki-componentloader": "~1"
             },
             "require-dev": {
-                "mediawiki/mediawiki-codesniffer": "45.0.0",
-                "mediawiki/mediawiki-phan-config": "0.14.0",
-                "mediawiki/minus-x": "1.1.3",
+                "mediawiki/mediawiki-codesniffer": "52.0.0",
+                "mediawiki/mediawiki-phan-config": "0.20.0",
+                "mediawiki/minus-x": "2.0.1",
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-04-07T20:01:18+00:00",
+            "time": "2026-10-14T09:28:15+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -5583,7 +5585,7 @@
             "description": "Provides classes and services to import content into MediaWiki",
             "support": {
                 "issues": "https://github.com/hallowelt/mwstake-mediawiki-component-contentprovisioner/issues",
-                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-contentprovisioner/tree/3.0.3"
+                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-contentprovisioner/tree/3.0.4"
             },
             "install-path": "../mwstake/mediawiki-component-contentprovisioner"
         },
@@ -5642,17 +5644,17 @@
         },
         {
             "name": "mwstake/mediawiki-component-dynamicconfig",
-            "version": "2.0.2",
-            "version_normalized": "2.0.2.0",
+            "version": "2.1.2",
+            "version_normalized": "2.1.2.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hallowelt/mwstake-mediawiki-component-dynamicconfig.git",
-                "reference": "428376b2fc60cfc089ba73fdda9f23db629ea51a"
+                "reference": "c6933391449b42a99a593b00d778d54ae690c46c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-dynamicconfig/zipball/428376b2fc60cfc089ba73fdda9f23db629ea51a",
-                "reference": "428376b2fc60cfc089ba73fdda9f23db629ea51a",
+                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-dynamicconfig/zipball/c6933391449b42a99a593b00d778d54ae690c46c",
+                "reference": "c6933391449b42a99a593b00d778d54ae690c46c",
                 "shasum": ""
             },
             "require": {
@@ -5660,19 +5662,19 @@
                 "mwstake/mediawiki-componentloader": "~1"
             },
             "require-dev": {
-                "mediawiki/mediawiki-codesniffer": "45.0.0",
-                "mediawiki/mediawiki-phan-config": "0.14.0",
-                "mediawiki/minus-x": "1.1.3",
+                "mediawiki/mediawiki-codesniffer": "52.0.0",
+                "mediawiki/mediawiki-phan-config": "0.20.0",
+                "mediawiki/minus-x": "2.0.1",
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2025-07-02T06:50:36+00:00",
+            "time": "2026-09-02T09:10:39+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
                 "psr-4": {
                     "MWStake\\MediaWiki\\Component\\DynamicConfig\\": "src/",
-                    "MWStake\\MediaWiki\\Component\\DynamicConfig\\Tests\\": "tests/phpunit/"
+                    "MWStake\\MediaWiki\\Component\\DynamicConfig\\Tests\\Unit\\": "tests/phpunit/unit/"
                 },
                 "files": [
                     "bootstrap.php"
@@ -5822,17 +5824,17 @@
         },
         {
             "name": "mwstake/mediawiki-component-formengine",
-            "version": "3.1.3",
-            "version_normalized": "3.1.3.0",
+            "version": "3.1.5",
+            "version_normalized": "3.1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hallowelt/mwstake-mediawiki-component-formengine.git",
-                "reference": "722c1add5275f88021f4f6c404cfec737b57ddcc"
+                "reference": "e419a010f21aa73950ca28f59846b8e1fe0ca120"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-formengine/zipball/722c1add5275f88021f4f6c404cfec737b57ddcc",
-                "reference": "722c1add5275f88021f4f6c404cfec737b57ddcc",
+                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-formengine/zipball/e419a010f21aa73950ca28f59846b8e1fe0ca120",
+                "reference": "e419a010f21aa73950ca28f59846b8e1fe0ca120",
                 "shasum": ""
             },
             "require": {
@@ -5840,13 +5842,13 @@
                 "mwstake/mediawiki-componentloader": "~1"
             },
             "require-dev": {
-                "mediawiki/mediawiki-codesniffer": "45.0.0",
-                "mediawiki/mediawiki-phan-config": "0.14.0",
-                "mediawiki/minus-x": "1.1.3",
+                "mediawiki/mediawiki-codesniffer": "52.0.0",
+                "mediawiki/mediawiki-phan-config": "0.20.0",
+                "mediawiki/minus-x": "2.0.1",
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-06-10T12:41:46+00:00",
+            "time": "2026-09-23T09:52:29+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -5872,7 +5874,7 @@
             "description": "Provides a OOJS based form engine for MediaWiki",
             "support": {
                 "issues": "https://github.com/hallowelt/mwstake-mediawiki-component-formengine/issues",
-                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-formengine/tree/3.1.3"
+                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-formengine/tree/3.1.5"
             },
             "install-path": "../mwstake/mediawiki-component-formengine"
         },
@@ -5934,30 +5936,31 @@
         },
         {
             "name": "mwstake/mediawiki-component-inputprocessor",
-            "version": "1.1.6",
-            "version_normalized": "1.1.6.0",
+            "version": "1.1.7",
+            "version_normalized": "1.1.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hallowelt/mwstake-mediawiki-component-inputprocessor.git",
-                "reference": "58d5866dc3b82dd369152b7f1822b1d8ec1bc73b"
+                "reference": "97a68ef3a2eddb3af63ec130fc0b2f649cd09b1c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-inputprocessor/zipball/58d5866dc3b82dd369152b7f1822b1d8ec1bc73b",
-                "reference": "58d5866dc3b82dd369152b7f1822b1d8ec1bc73b",
+                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-inputprocessor/zipball/97a68ef3a2eddb3af63ec130fc0b2f649cd09b1c",
+                "reference": "97a68ef3a2eddb3af63ec130fc0b2f649cd09b1c",
                 "shasum": ""
             },
             "require": {
+                "composer/installers": "~1.0|~2",
                 "mwstake/mediawiki-componentloader": "~1"
             },
             "require-dev": {
-                "mediawiki/mediawiki-codesniffer": "45.0.0",
-                "mediawiki/mediawiki-phan-config": "0.14.0",
-                "mediawiki/minus-x": "1.1.3",
+                "mediawiki/mediawiki-codesniffer": "52.0.0",
+                "mediawiki/mediawiki-phan-config": "0.20.0",
+                "mediawiki/minus-x": "2.0.1",
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-06-02T11:30:56+00:00",
+            "time": "2026-09-28T09:25:44+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -5984,36 +5987,37 @@
             "description": "Provides a simple framework for processing user input",
             "support": {
                 "issues": "https://github.com/hallowelt/mwstake-mediawiki-component-inputprocessor/issues",
-                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-inputprocessor/tree/1.1.6"
+                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-inputprocessor/tree/1.1.7"
             },
             "install-path": "../mwstake/mediawiki-component-inputprocessor"
         },
         {
             "name": "mwstake/mediawiki-component-manifestregistry",
-            "version": "3.0.1",
-            "version_normalized": "3.0.1.0",
+            "version": "3.0.2",
+            "version_normalized": "3.0.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hallowelt/mwstake-mediawiki-component-manifestregistry.git",
-                "reference": "6212b6f0221c9d7f8b5d9f48d0f5ac910cc2c72a"
+                "reference": "81cca5fa40bc0f286b2a821d0fa49f6be7a965f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-manifestregistry/zipball/6212b6f0221c9d7f8b5d9f48d0f5ac910cc2c72a",
-                "reference": "6212b6f0221c9d7f8b5d9f48d0f5ac910cc2c72a",
+                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-manifestregistry/zipball/81cca5fa40bc0f286b2a821d0fa49f6be7a965f5",
+                "reference": "81cca5fa40bc0f286b2a821d0fa49f6be7a965f5",
                 "shasum": ""
             },
             "require": {
+                "composer/installers": "~1.0|~2",
                 "mwstake/mediawiki-componentloader": "~1"
             },
             "require-dev": {
-                "mediawiki/mediawiki-codesniffer": "45.0.0",
-                "mediawiki/mediawiki-phan-config": "0.14.0",
-                "mediawiki/minus-x": "1.1.3",
+                "mediawiki/mediawiki-codesniffer": "52.0.0",
+                "mediawiki/mediawiki-phan-config": "0.20.0",
+                "mediawiki/minus-x": "2.0.1",
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2025-07-02T09:13:45+00:00",
+            "time": "2026-09-16T19:27:50+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -6022,7 +6026,7 @@
                 ],
                 "psr-4": {
                     "MWStake\\MediaWiki\\Component\\ManifestRegistry\\": "src/",
-                    "MWStake\\MediaWiki\\Component\\ManifestRegistry\\Tests\\": "tests/"
+                    "MWStake\\MediaWiki\\Component\\ManifestRegistry\\Tests\\Unit\\": "tests/phpunit/unit/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -6039,7 +6043,7 @@
             "description": "Provides classes and services to interact with registries in MediaWiki manifests",
             "support": {
                 "issues": "https://github.com/hallowelt/mwstake-mediawiki-component-manifestregistry/issues",
-                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-manifestregistry/tree/3.0.1"
+                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-manifestregistry/tree/3.0.2"
             },
             "install-path": "../mwstake/mediawiki-component-manifestregistry"
         },
@@ -6270,32 +6274,33 @@
         },
         {
             "name": "mwstake/mediawiki-component-wikitext",
-            "version": "7.0.3",
-            "version_normalized": "7.0.3.0",
+            "version": "7.0.4",
+            "version_normalized": "7.0.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hallowelt/mwstake-mediawiki-component-wikitext.git",
-                "reference": "d40f96f66b79ecb2c7e0f05599c2428adbaa451e"
+                "reference": "b5e23e774788ace18064cc630279493ead6ade2a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-wikitext/zipball/d40f96f66b79ecb2c7e0f05599c2428adbaa451e",
-                "reference": "d40f96f66b79ecb2c7e0f05599c2428adbaa451e",
+                "url": "https://api.github.com/repos/hallowelt/mwstake-mediawiki-component-wikitext/zipball/b5e23e774788ace18064cc630279493ead6ade2a",
+                "reference": "b5e23e774788ace18064cc630279493ead6ade2a",
                 "shasum": ""
             },
             "require": {
+                "composer/installers": "~1.0|~2",
                 "mwstake/mediawiki-component-manifestregistry": "~3.0",
                 "mwstake/mediawiki-componentloader": "~1",
                 "mwstake/mediawiki-lib-nodes": "~2"
             },
             "require-dev": {
-                "mediawiki/mediawiki-codesniffer": "45.0.0",
-                "mediawiki/mediawiki-phan-config": "0.14.0",
-                "mediawiki/minus-x": "1.1.3",
+                "mediawiki/mediawiki-codesniffer": "52.0.0",
+                "mediawiki/mediawiki-phan-config": "0.20.0",
+                "mediawiki/minus-x": "2.0.1",
                 "php-parallel-lint/php-console-highlighter": "1.0.0",
                 "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
-            "time": "2026-05-28T14:54:01+00:00",
+            "time": "2026-09-16T19:15:08+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -6321,7 +6326,7 @@
             "description": "Provides wikitext handling and tree parsing",
             "support": {
                 "issues": "https://github.com/hallowelt/mwstake-mediawiki-component-wikitext/issues",
-                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-wikitext/tree/7.0.3"
+                "source": "https://github.com/hallowelt/mwstake-mediawiki-component-wikitext/tree/7.0.4"
             },
             "install-path": "../mwstake/mediawiki-component-wikitext"
         },
@@ -6978,7 +6983,6 @@
                 "issues": "http://pear.php.net/bugs/search.php?cmd=display&package_name[]=Net_Socket",
                 "source": "https://github.com/pear/Net_Socket"
             },
-            "abandoned": true,
             "install-path": "../pear/net_socket"
         },
         {
@@ -8069,23 +8073,23 @@
         },
         {
             "name": "symfony/process",
-            "version": "v6.4.41",
-            "version_normalized": "6.4.41.0",
+            "version": "v6.4.48",
+            "version_normalized": "6.4.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "c8fc09bdfe9fde9aaa89b415a4477feaccec16a7"
+                "reference": "2a0cb83994a4b8a5f92fc91b8b4527e6e227c6f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/c8fc09bdfe9fde9aaa89b415a4477feaccec16a7",
-                "reference": "c8fc09bdfe9fde9aaa89b415a4477feaccec16a7",
+                "url": "https://api.github.com/repos/symfony/process/zipball/2a0cb83994a4b8a5f92fc91b8b4527e6e227c6f5",
+                "reference": "2a0cb83994a4b8a5f92fc91b8b4527e6e227c6f5",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.1"
             },
-            "time": "2026-05-23T13:47:21+00:00",
+            "time": "2026-10-08T05:06:07+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -8113,7 +8117,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v6.4.41"
+                "source": "https://github.com/symfony/process/tree/v6.4.48"
             },
             "funding": [
                 {
@@ -9288,17 +9292,17 @@
         },
         {
             "name": "wikimedia/parsoid",
-            "version": "v0.20.8",
-            "version_normalized": "0.20.8.0",
+            "version": "v0.20.10",
+            "version_normalized": "0.20.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wikimedia/mediawiki-services-parsoid.git",
-                "reference": "e1ad85b8253ea83c3bba86276cccaebbd0db094a"
+                "reference": "e3c8b483a0682c87f7ffec7a2684ecc4ddbf91eb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wikimedia/mediawiki-services-parsoid/zipball/e1ad85b8253ea83c3bba86276cccaebbd0db094a",
-                "reference": "e1ad85b8253ea83c3bba86276cccaebbd0db094a",
+                "url": "https://api.github.com/repos/wikimedia/mediawiki-services-parsoid/zipball/e3c8b483a0682c87f7ffec7a2684ecc4ddbf91eb",
+                "reference": "e3c8b483a0682c87f7ffec7a2684ecc4ddbf91eb",
                 "shasum": ""
             },
             "require": {
@@ -9325,8 +9329,8 @@
             },
             "require-dev": {
                 "ext-curl": "*",
-                "mediawiki/mediawiki-codesniffer": "45.0.0",
-                "mediawiki/mediawiki-phan-config": "0.14.0",
+                "mediawiki/mediawiki-codesniffer": "48.0.1",
+                "mediawiki/mediawiki-phan-config": "0.20.0",
                 "mediawiki/minus-x": "1.1.3",
                 "monolog/monolog": "^2.2.0",
                 "nikic/php-parser": "^4.10.2",
@@ -9342,7 +9346,7 @@
             "suggest": {
                 "wikimedia/langconv": "Provides script conversion support"
             },
-            "time": "2026-04-13T16:23:34+00:00",
+            "time": "2026-10-01T09:53:39+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -9368,7 +9372,7 @@
             ],
             "support": {
                 "irc": "irc://irc.libera.chat/mediawiki-parsoid",
-                "source": "https://github.com/wikimedia/mediawiki-services-parsoid/tree/v0.20.8",
+                "source": "https://github.com/wikimedia/mediawiki-services-parsoid/tree/v0.20.10",
                 "wiki": "https://www.mediawiki.org/wiki/Parsoid"
             },
             "install-path": "../wikimedia/parsoid"

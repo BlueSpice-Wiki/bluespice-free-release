@@ -3,7 +3,7 @@
         'name' => 'bluespice/core',
         'pretty_version' => 'dev-REL1_43-5.1.x',
         'version' => 'dev-REL1_43-5.1.x',
-        'reference' => '3d2bef80038658f667968a1d5517d185052cf4f5',
+        'reference' => '906349547134a8bbb74619daa7838bfda3dfd7d2',
         'type' => 'mediawiki-core',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'bluespice/about' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => 'dced7eb32a99099fb2928feac81fdb848511b5bd',
+            'reference' => 'f58096fcbb7fa8c0618adce2c876b74e59061ada',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceAbout',
             'aliases' => array(),
@@ -31,7 +31,7 @@
         'bluespice/articleinfo' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '6e4cb935be6e398b879820c66946991547af9710',
+            'reference' => '1dfa03ee2f0cfda3af68974c69c44d5645250b52',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceArticleInfo',
             'aliases' => array(),
@@ -40,7 +40,7 @@
         'bluespice/authors' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '5b1cd973a4a5a02a06a95c5b9f1f86eff67fd1ba',
+            'reference' => '2c0babdf34f9ec884ab063f2a803f84b6948843e',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceAuthors',
             'aliases' => array(),
@@ -49,7 +49,7 @@
         'bluespice/avatars' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '8161e81620655270e651c2b44b00da548bf7a3c0',
+            'reference' => 'c0c6805c0e224aa11ac698a086fc4dd0fbc50866',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceAvatars',
             'aliases' => array(),
@@ -58,7 +58,7 @@
         'bluespice/checklist' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '1a649b3a06491d602e6151521e06383865e699e4',
+            'reference' => 'a96068ba25db041ad17092b2c382658b3783abc7',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceChecklist',
             'aliases' => array(),
@@ -67,7 +67,7 @@
         'bluespice/configmanager' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => 'b5c96d9d50db970bd35fc7aa02baee23efbae11a',
+            'reference' => '1146429a0e6530205e4e61b62a2de3f93d13a913',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceConfigManager',
             'aliases' => array(),
@@ -76,7 +76,7 @@
         'bluespice/contextmenu' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '91113b32b30bfed31fa49d6a683924d6791307aa',
+            'reference' => '9f543feefe7b25a81b36cc2a5c2039673787372b',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceContextMenu',
             'aliases' => array(),
@@ -85,7 +85,7 @@
         'bluespice/core' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '3d2bef80038658f667968a1d5517d185052cf4f5',
+            'reference' => '906349547134a8bbb74619daa7838bfda3dfd7d2',
             'type' => 'mediawiki-core',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -94,7 +94,7 @@
         'bluespice/countthings' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '7217d62c66b261ad413a7e7e6223900820a88200',
+            'reference' => '1ee6aa3e49d6c6838df25d7297441ecb205e7ab3',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceCountThings',
             'aliases' => array(),
@@ -103,7 +103,7 @@
         'bluespice/custommenu' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '95dca7d431a667d5019d31eda64da7427121a290',
+            'reference' => 'c00fe59d889cb2f7d7429d03f5be9edc0ab169f6',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceCustomMenu',
             'aliases' => array(),
@@ -112,7 +112,7 @@
         'bluespice/discovery-skin' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '589898e6c7bf7f09eebeab1963c030977642fc75',
+            'reference' => '2f6c5fcad11c230cac61527fbee5d60e4eee3717',
             'type' => 'mediawiki-skin',
             'install_path' => __DIR__ . '/../../skins/BlueSpiceDiscovery',
             'aliases' => array(),
@@ -121,7 +121,7 @@
         'bluespice/distributionconnector' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '0dd37da5fcfd766e2c275faad873a2dfbbbde666',
+            'reference' => '4b0fe9b6cb15f7a320cac8b23b0b246262d3049e',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceDistributionConnector',
             'aliases' => array(),
@@ -130,7 +130,7 @@
         'bluespice/emoticons' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => 'e5a661fd2a7c56c2082e12cfdedc3c75b7a31f75',
+            'reference' => 'bfe2244d905932656c21e127c139d729482578ee',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceEmoticons',
             'aliases' => array(),
@@ -139,7 +139,7 @@
         'bluespice/extendedsearch' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '685336a288702b0a66c39957f57077ed84a8159b',
+            'reference' => '80aaf937cc5b56618810eb24799924eb9118f25e',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceExtendedSearch',
             'aliases' => array(),
@@ -148,7 +148,7 @@
         'bluespice/extendedstatistics' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '6246ea70e9da99cff1950b8ee4747009191dd7a8',
+            'reference' => '383d241e54189e3a5cca60246f8cfe857661ab27',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceExtendedStatistics',
             'aliases' => array(),
@@ -157,7 +157,7 @@
         'bluespice/foundation' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '7002c33047b326bd9fc46655fb462ec7af83f194',
+            'reference' => '61649717495614d0e29f81ff493a2b058e83a53a',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceFoundation',
             'aliases' => array(),
@@ -166,7 +166,7 @@
         'bluespice/hidetitle' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '672e7b85d8766ae5a16817e179ba67fdb2000598',
+            'reference' => 'b03745915964bf32ee0569e603041d02d5b74122',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceHideTitle',
             'aliases' => array(),
@@ -175,7 +175,7 @@
         'bluespice/insertcategory' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '4decfaad970508261a6fe7a7c03e21824153d1d2',
+            'reference' => '35dde006ec9c17d2e26637069dafe7fa64b0970d',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceInsertCategory',
             'aliases' => array(),
@@ -184,7 +184,7 @@
         'bluespice/instancestatus' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => 'c92b119230084e8177500890b623ce4a30a5c7df',
+            'reference' => '1533cc9a45174b82246c01108b65702d3c4caa27',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceInstanceStatus',
             'aliases' => array(),
@@ -193,7 +193,7 @@
         'bluespice/interwikilinks' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '7fb2c26df3393c61d412d0a59a1c1867b3b40c94',
+            'reference' => '72a5c1257273aa46e92cee34a5c0446d4ffc3427',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceInterWikiLinks',
             'aliases' => array(),
@@ -202,7 +202,7 @@
         'bluespice/namespacemanager' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '2b04dbc5b1c04941bde38bf5c3b57eb0a54635cb',
+            'reference' => '2e01dde57916ae9fe3eda15765ec204a26da3758',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceNamespaceManager',
             'aliases' => array(),
@@ -211,7 +211,7 @@
         'bluespice/pageaccess' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '0c5ef8155d08cd620f24d44e96199a4488f00b1b',
+            'reference' => 'd3a9d7ce91b1ab3da376ca1863cdbfefaafa59c5',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpicePageAccess',
             'aliases' => array(),
@@ -220,7 +220,7 @@
         'bluespice/pageassignments' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '9f5c1d8d35db473aa7776f2ffed7b1dddc658d85',
+            'reference' => '9f869c37746793152393cf1c0465bf6f348f826f',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpicePageAssignments',
             'aliases' => array(),
@@ -229,7 +229,7 @@
         'bluespice/pagesvisited' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '4379d4442f1d268bc0fd63f654f0c7dbf927ade2',
+            'reference' => '8624bce21d88bdf94e797ae900bdc4840d33b4f4',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpicePagesVisited',
             'aliases' => array(),
@@ -238,7 +238,7 @@
         'bluespice/pagetemplates' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '550af1fa7481803e53a0c650540871081e128550',
+            'reference' => 'be2333b9bb79792a475a8e05e9f1f2947c91052e',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpicePageTemplates',
             'aliases' => array(),
@@ -247,7 +247,7 @@
         'bluespice/permissionmanager' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => 'bd78ffd546c52d015b48fba6941c6bb9a0d634fc',
+            'reference' => '2b5dc5bb2cfb7952112d88cf879430527d0f0afa',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpicePermissionManager',
             'aliases' => array(),
@@ -256,7 +256,7 @@
         'bluespice/qrcode' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => 'dbce50b7e8fd857fb7015b86c432dd8fd0f0d125',
+            'reference' => '1ff7572a35e1cfa0890d5369d4bef96869e61296',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceQrCode',
             'aliases' => array(),
@@ -265,7 +265,7 @@
         'bluespice/readers' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => 'd8068d4809175be96ea88488ab396d891a4a339c',
+            'reference' => 'd424f52c485ec1a53ab7fb872f65d729df6b481b',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceReaders',
             'aliases' => array(),
@@ -274,7 +274,7 @@
         'bluespice/rssfeeder' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '37ea6e4da79800a0999dcafa26752ac1054f8244',
+            'reference' => '9bd9683bf7d5281f6dab4cc3b7b2c55df574f5b1',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceRSSFeeder',
             'aliases' => array(),
@@ -283,7 +283,7 @@
         'bluespice/saferedit' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '8e2d838e4ac4fd414e44f12fc63b13d01a8af70a',
+            'reference' => 'a293a851120e0f051a94b0e439cfbff134f829ab',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceSaferEdit',
             'aliases' => array(),
@@ -292,7 +292,7 @@
         'bluespice/smartlist' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '038156c50af0aad8e79a98095c6e50d09df2a649',
+            'reference' => '9cb15e7b8f51e1ba7836337de1a23e93de43da51',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceSmartList',
             'aliases' => array(),
@@ -301,7 +301,7 @@
         'bluespice/tagcloud' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '747835bad15e05c90f495b4f81cf88e5de4eef47',
+            'reference' => 'e9901e564006d9d674c2e2ab923550097a9daa94',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceTagCloud',
             'aliases' => array(),
@@ -310,7 +310,7 @@
         'bluespice/usagetracker' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '40057cb5004cb7cf0b1305378c28da768818923d',
+            'reference' => 'cc9cb67cafff46cfb451169e622f61bf57913752',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceUsageTracker',
             'aliases' => array(),
@@ -319,7 +319,7 @@
         'bluespice/usermanager' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '625ecabc2e07c3aab14ee1f9c176b12d6e326db7',
+            'reference' => 'da4535108da846f784b1268d43f05af5ef840aa6',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceUserManager',
             'aliases' => array(),
@@ -328,7 +328,7 @@
         'bluespice/usersidebar' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => 'db040a5d081105fb5909aa1395e9a5ab39a21fca',
+            'reference' => '373d21a3e6f43d240ab495e10687fe09119abf8e',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceUserSidebar',
             'aliases' => array(),
@@ -337,7 +337,7 @@
         'bluespice/visualeditorconnector' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => 'c798001c5469d836b9b8c358db4a693a1c456a21',
+            'reference' => 'c3665e48c7852198fa927f66606ce4931fbf63ad',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceVisualEditorConnector',
             'aliases' => array(),
@@ -346,7 +346,7 @@
         'bluespice/watchlist' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => 'f81578f45c15ba61271acfd3ccba927133e8c9a4',
+            'reference' => 'ae15c45cb21be24dddf46e414dd72b7ffa07160f',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceWatchList',
             'aliases' => array(),
@@ -355,7 +355,7 @@
         'bluespice/whoisonline' => array(
             'pretty_version' => 'dev-REL1_43-5.1.x',
             'version' => 'dev-REL1_43-5.1.x',
-            'reference' => '66bbec990b10be04fdb63741728e48bd9ea51068',
+            'reference' => '21d90bb073d6a6a2b7ad26b9ce923a82572df429',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/BlueSpiceWhoIsOnline',
             'aliases' => array(),
@@ -461,27 +461,27 @@
             'dev_requirement' => false,
         ),
         'guzzlehttp/guzzle' => array(
-            'pretty_version' => '7.15.1',
-            'version' => '7.15.1.0',
-            'reference' => '61443dfb33c62f308ee8add20f45b4d6e4bf8d2f',
+            'pretty_version' => '7.15.2',
+            'version' => '7.15.2.0',
+            'reference' => '744101956d78b7c1384d0cbf379db13e859167bf',
             'type' => 'library',
             'install_path' => __DIR__ . '/../guzzlehttp/guzzle',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'guzzlehttp/promises' => array(
-            'pretty_version' => '2.5.1',
-            'version' => '2.5.1.0',
-            'reference' => '9ad1e4fc607446a055b95870c7f668e93b5cff29',
+            'pretty_version' => '2.6.0',
+            'version' => '2.6.0.0',
+            'reference' => '3d88c829bd5f13d13847b39067dbf09a60af2154',
             'type' => 'library',
             'install_path' => __DIR__ . '/../guzzlehttp/promises',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'guzzlehttp/psr7' => array(
-            'pretty_version' => '2.13.0',
-            'version' => '2.13.0.0',
-            'reference' => 'dad89620b7a6edb60c15858442eb2e408b45d8f4',
+            'pretty_version' => '2.13.2',
+            'version' => '2.13.2.0',
+            'reference' => 'adee536f95101929f262b8c59e8a61472f347d58',
             'type' => 'library',
             'install_path' => __DIR__ . '/../guzzlehttp/psr7',
             'aliases' => array(),
@@ -496,7 +496,7 @@
         'hallowelt/filter-special-pages' => array(
             'pretty_version' => 'dev-REL1_43-3.0.x',
             'version' => 'dev-REL1_43-3.0.x',
-            'reference' => 'e10939554e234eab07b195b8721239a656f6d7da',
+            'reference' => '0f294b14dd708c8980d0aeb038f7982aaeb8f36d',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/FilterSpecialPages',
             'aliases' => array(),
@@ -550,7 +550,7 @@
         'mediawiki/content-droplets' => array(
             'pretty_version' => 'dev-REL1_43-2.0.x',
             'version' => 'dev-REL1_43-2.0.x',
-            'reference' => '67291726001d6bd22c8fec6605b5689a3438565d',
+            'reference' => '0eb854be64ea31a284b8a5c1b9ad41ccc99cbb4b',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/ContentDroplets',
             'aliases' => array(),
@@ -565,7 +565,7 @@
         'mediawiki/enhanced-standard-uis' => array(
             'pretty_version' => 'dev-REL1_43-2.0.x',
             'version' => 'dev-REL1_43-2.0.x',
-            'reference' => 'f9f44ff9a50625ff45cdf8e536e213c5678327a7',
+            'reference' => '74b9c18604b9b47b73d57266b85416f37ac6bdb9',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/EnhancedStandardUIs',
             'aliases' => array(),
@@ -574,7 +574,7 @@
         'mediawiki/enhanced-upload' => array(
             'pretty_version' => 'dev-REL1_43-4.0.x',
             'version' => 'dev-REL1_43-4.0.x',
-            'reference' => '628bda5a74421daf12feb1712b322ec13e386424',
+            'reference' => '2abf104223ed20b7d7136a024597a20096624f7e',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/EnhancedUpload',
             'aliases' => array(),
@@ -583,7 +583,7 @@
         'mediawiki/flexiskin' => array(
             'pretty_version' => 'dev-REL1_43-3.0.x',
             'version' => 'dev-REL1_43-3.0.x',
-            'reference' => 'b2688e034b954c4de8f0cc70b8940c9fa673ef7f',
+            'reference' => '5ec4b153d90631741fa5650f533bdbf464ea24af',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/FlexiSkin',
             'aliases' => array(),
@@ -610,7 +610,7 @@
         'mediawiki/image-map-edit' => array(
             'pretty_version' => 'dev-REL1_43-3.0.x',
             'version' => 'dev-REL1_43-3.0.x',
-            'reference' => 'bb5cbd37314a22305ff623e5b04304d50a4de041',
+            'reference' => '47f0f7f2ecf130d5dce06bfa0afde341554048cc',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/ImageMapEdit',
             'aliases' => array(),
@@ -619,7 +619,7 @@
         'mediawiki/invite-signup' => array(
             'pretty_version' => 'dev-REL1_43',
             'version' => 'dev-REL1_43',
-            'reference' => '117f0f535547059f8f2576acdd32a6cb48122521',
+            'reference' => 'e0576a2099238ef700ac5f98d3408a98ecfe7853',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/InviteSignup',
             'aliases' => array(),
@@ -646,7 +646,7 @@
         'mediawiki/menu-editor' => array(
             'pretty_version' => 'dev-REL1_43-3.1.x',
             'version' => 'dev-REL1_43-3.1.x',
-            'reference' => '8bb687e07ca454882331c2159b75d02a42b43373',
+            'reference' => 'ec910f3e8610296f7086e721129176f064bad959',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/MenuEditor',
             'aliases' => array(),
@@ -655,7 +655,7 @@
         'mediawiki/notify-me' => array(
             'pretty_version' => 'dev-REL1_43-2.0.x',
             'version' => 'dev-REL1_43-2.0.x',
-            'reference' => 'c8f5056381d365151b92aeef04d4b3b6b83306fa',
+            'reference' => 'd76944a9f18381b8340f499bc444b408a6d0ca8a',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/NotifyMe',
             'aliases' => array(),
@@ -664,7 +664,7 @@
         'mediawiki/oojsplus' => array(
             'pretty_version' => 'dev-REL1_43-3.1.x',
             'version' => 'dev-REL1_43-3.1.x',
-            'reference' => '024b3f6db12ed29b55fd35a614efc98521cb45f2',
+            'reference' => '8884fedac99a531946b05f7b634de27c82e66623',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/OOJSPlus',
             'aliases' => array(),
@@ -673,7 +673,7 @@
         'mediawiki/page-header' => array(
             'pretty_version' => 'dev-REL1_43-3.0.x',
             'version' => 'dev-REL1_43-3.0.x',
-            'reference' => '33893c07623da90e7d715e8a6e4f8f8897858ef7',
+            'reference' => '3d0da65e007ec57abd79dbd0f819eaa95dc203a0',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/PageHeader',
             'aliases' => array(),
@@ -682,7 +682,7 @@
         'mediawiki/pdf-creator' => array(
             'pretty_version' => 'dev-REL1_43-1.1.x',
             'version' => 'dev-REL1_43-1.1.x',
-            'reference' => 'a79a67436b96369968d3c568319e016ba4bd0dfa',
+            'reference' => 'a55a90b5a8f9b32630dae14147010442d7d03581',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/PDFCreator',
             'aliases' => array(),
@@ -709,7 +709,7 @@
         'mediawiki/standard-dialogs' => array(
             'pretty_version' => 'dev-REL1_43-3.0.x',
             'version' => 'dev-REL1_43-3.0.x',
-            'reference' => 'd6b503b788f66a9bf4e901a5361988d4c57f5783',
+            'reference' => '74d6a2ef495542c20880bbd08d57d61fefd4b56b',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/StandardDialogs',
             'aliases' => array(),
@@ -745,7 +745,7 @@
         'mediawiki/user-functions' => array(
             'pretty_version' => 'dev-REL1_43',
             'version' => 'dev-REL1_43',
-            'reference' => '5a672a6b55f475b2a6b90a92e4e47ab65cc808ac',
+            'reference' => 'a335d2edf876777e707222c8074faa04eb1dd019',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/UserFunctions',
             'aliases' => array(),
@@ -763,7 +763,7 @@
         'mediawiki/user-profile' => array(
             'pretty_version' => 'dev-REL1_43-1.1.x',
             'version' => 'dev-REL1_43-1.1.x',
-            'reference' => '0dae54a3d990bfb310b025f08cf01f3fc85e9328',
+            'reference' => '818bc88ab2a082978aeac8aaa3bc08159b2a7995',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/UserProfile',
             'aliases' => array(),
@@ -781,7 +781,7 @@
         'mediawiki/visual-editor-plus' => array(
             'pretty_version' => 'dev-REL1_43-2.1.x',
             'version' => 'dev-REL1_43-2.1.x',
-            'reference' => 'e238ff9e1c1b927cf57d284b1339819ab13db195',
+            'reference' => '23695d267bc90e71bed1f2ac7aacf3d24f6c5947',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/VisualEditorPlus',
             'aliases' => array(),
@@ -790,7 +790,7 @@
         'mediawiki/vuejs-plus' => array(
             'pretty_version' => 'dev-REL1_43-2.0.x',
             'version' => 'dev-REL1_43-2.0.x',
-            'reference' => '29b9181c3d907e05323da4e1d36030400eaf184b',
+            'reference' => '7cf3874f20428154c3a3f30ae33f160f1bc7b7b8',
             'type' => 'mediawiki-extension',
             'install_path' => __DIR__ . '/../../extensions/VueJsPlus',
             'aliases' => array(),
@@ -815,9 +815,9 @@
             'dev_requirement' => false,
         ),
         'mwstake/mediawiki-component-commonuserinterface' => array(
-            'pretty_version' => '7.0.1',
-            'version' => '7.0.1.0',
-            'reference' => '103ea6d53e5a43a978225ced6367d5427380d860',
+            'pretty_version' => '7.0.3',
+            'version' => '7.0.3.0',
+            'reference' => '7de8d17038f70782faf9029e11066c818c536d9d',
             'type' => 'library',
             'install_path' => __DIR__ . '/../mwstake/mediawiki-component-commonuserinterface',
             'aliases' => array(),
@@ -833,9 +833,9 @@
             'dev_requirement' => false,
         ),
         'mwstake/mediawiki-component-contentprovisioner' => array(
-            'pretty_version' => '3.0.3',
-            'version' => '3.0.3.0',
-            'reference' => '5c0549bedf7adb05bc7becc677d6a645b94eb153',
+            'pretty_version' => '3.0.4',
+            'version' => '3.0.4.0',
+            'reference' => 'a0b1a8fa23166230d50a853ced9bb7623514af83',
             'type' => 'library',
             'install_path' => __DIR__ . '/../mwstake/mediawiki-component-contentprovisioner',
             'aliases' => array(),
@@ -851,9 +851,9 @@
             'dev_requirement' => false,
         ),
         'mwstake/mediawiki-component-dynamicconfig' => array(
-            'pretty_version' => '2.0.2',
-            'version' => '2.0.2.0',
-            'reference' => '428376b2fc60cfc089ba73fdda9f23db629ea51a',
+            'pretty_version' => '2.1.2',
+            'version' => '2.1.2.0',
+            'reference' => 'c6933391449b42a99a593b00d778d54ae690c46c',
             'type' => 'library',
             'install_path' => __DIR__ . '/../mwstake/mediawiki-component-dynamicconfig',
             'aliases' => array(),
@@ -878,9 +878,9 @@
             'dev_requirement' => false,
         ),
         'mwstake/mediawiki-component-formengine' => array(
-            'pretty_version' => '3.1.3',
-            'version' => '3.1.3.0',
-            'reference' => '722c1add5275f88021f4f6c404cfec737b57ddcc',
+            'pretty_version' => '3.1.5',
+            'version' => '3.1.5.0',
+            'reference' => 'e419a010f21aa73950ca28f59846b8e1fe0ca120',
             'type' => 'library',
             'install_path' => __DIR__ . '/../mwstake/mediawiki-component-formengine',
             'aliases' => array(),
@@ -896,18 +896,18 @@
             'dev_requirement' => false,
         ),
         'mwstake/mediawiki-component-inputprocessor' => array(
-            'pretty_version' => '1.1.6',
-            'version' => '1.1.6.0',
-            'reference' => '58d5866dc3b82dd369152b7f1822b1d8ec1bc73b',
+            'pretty_version' => '1.1.7',
+            'version' => '1.1.7.0',
+            'reference' => '97a68ef3a2eddb3af63ec130fc0b2f649cd09b1c',
             'type' => 'library',
             'install_path' => __DIR__ . '/../mwstake/mediawiki-component-inputprocessor',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'mwstake/mediawiki-component-manifestregistry' => array(
-            'pretty_version' => '3.0.1',
-            'version' => '3.0.1.0',
-            'reference' => '6212b6f0221c9d7f8b5d9f48d0f5ac910cc2c72a',
+            'pretty_version' => '3.0.2',
+            'version' => '3.0.2.0',
+            'reference' => '81cca5fa40bc0f286b2a821d0fa49f6be7a965f5',
             'type' => 'library',
             'install_path' => __DIR__ . '/../mwstake/mediawiki-component-manifestregistry',
             'aliases' => array(),
@@ -950,9 +950,9 @@
             'dev_requirement' => false,
         ),
         'mwstake/mediawiki-component-wikitext' => array(
-            'pretty_version' => '7.0.3',
-            'version' => '7.0.3.0',
-            'reference' => 'd40f96f66b79ecb2c7e0f05599c2428adbaa451e',
+            'pretty_version' => '7.0.4',
+            'version' => '7.0.4.0',
+            'reference' => 'b5e23e774788ace18064cc630279493ead6ade2a',
             'type' => 'library',
             'install_path' => __DIR__ . '/../mwstake/mediawiki-component-wikitext',
             'aliases' => array(),
@@ -1286,9 +1286,9 @@
             'dev_requirement' => false,
         ),
         'symfony/process' => array(
-            'pretty_version' => 'v6.4.41',
-            'version' => '6.4.41.0',
-            'reference' => 'c8fc09bdfe9fde9aaa89b415a4477feaccec16a7',
+            'pretty_version' => 'v6.4.48',
+            'version' => '6.4.48.0',
+            'reference' => '2a0cb83994a4b8a5f92fc91b8b4527e6e227c6f5',
             'type' => 'library',
             'install_path' => __DIR__ . '/../symfony/process',
             'aliases' => array(),
@@ -1475,9 +1475,9 @@
             'dev_requirement' => false,
         ),
         'wikimedia/parsoid' => array(
-            'pretty_version' => 'v0.20.8',
-            'version' => '0.20.8.0',
-            'reference' => 'e1ad85b8253ea83c3bba86276cccaebbd0db094a',
+            'pretty_version' => 'v0.20.10',
+            'version' => '0.20.10.0',
+            'reference' => 'e3c8b483a0682c87f7ffec7a2684ecc4ddbf91eb',
             'type' => 'library',
             'install_path' => __DIR__ . '/../wikimedia/parsoid',
             'aliases' => array(),
